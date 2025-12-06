@@ -1,0 +1,8 @@
+mode: set
+gopl.io/draft/split-test/split/split.go:3.41,7.22 3 0
+gopl.io/draft/split-test/split/split.go:7.22,8.15 1 0
+gopl.io/draft/split-test/split/split.go:8.15,11.12 3 0
+gopl.io/draft/split-test/split/split.go:13.3,13.31 1 0
+gopl.io/draft/split-test/split/split.go:15.2,15.23 1 0
+gopl.io/draft/split-test/split/split.go:15.23,17.3 1 0
+gopl.io/draft/split-test/split/split.go:18.2,18.12 1 0
